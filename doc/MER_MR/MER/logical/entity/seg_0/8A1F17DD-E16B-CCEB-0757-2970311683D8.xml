@@ -1,0 +1,124 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="8A1F17DD-E16B-CCEB-0757-2970311683D8" name="User">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-30 21:28:33 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<engineerTo>
+<item key="0C8EC718-F290-E862-59DB-8A4D39080971" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="user_id" id="E0DDCD1F-46BC-D931-5597-7BDB3848F762">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 02:58:47 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<engineerTo>
+<item key="0C8EC718-F290-E862-59DB-8A4D39080971" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="alt_id" id="A12ED3EC-2251-6322-0F6E-D7C2FB8AB53F">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:01:18 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<engineerTo>
+<item key="0C8EC718-F290-E862-59DB-8A4D39080971" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="password" id="5DBE1ADE-94C5-736D-E1A3-AF75286F69DC">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 02:58:50 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<engineerTo>
+<item key="0C8EC718-F290-E862-59DB-8A4D39080971" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="email" id="55D443BC-8551-C957-5904-618B486959BA">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 02:58:59 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<engineerTo>
+<item key="0C8EC718-F290-E862-59DB-8A4D39080971" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="full_name" id="C2244DF6-7370-9209-002A-62B10E2AAB47">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 02:59:07 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<engineerTo>
+<item key="0C8EC718-F290-E862-59DB-8A4D39080971" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="photo" id="60008324-AFA4-351E-E814-8852BC3538B9">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:03:45 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<engineerTo>
+<item key="0C8EC718-F290-E862-59DB-8A4D39080971" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="status" id="0C54E199-E9C8-F877-9EE8-3D31219F60A0">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:00:14 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<engineerTo>
+<item key="0C8EC718-F290-E862-59DB-8A4D39080971" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="created_at" id="A45B2B28-A10C-4897-B5F6-A78146A33B47">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 02:59:28 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<engineerTo>
+<item key="0C8EC718-F290-E862-59DB-8A4D39080971" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="updated_at" id="D5A10C7F-62FE-4809-267E-A9D7C0199028">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 02:59:39 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<engineerTo>
+<item key="0C8EC718-F290-E862-59DB-8A4D39080971" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="06FC0738-DD4C-A5CB-FD83-79E1014D8703" name="User PK">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 02:58:49 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<engineerTo>
+<item key="0C8EC718-F290-E862-59DB-8A4D39080971" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>E0DDCD1F-46BC-D931-5597-7BDB3848F762</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

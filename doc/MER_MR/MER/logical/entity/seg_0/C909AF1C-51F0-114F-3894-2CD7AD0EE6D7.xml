@@ -1,0 +1,67 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="C909AF1C-51F0-114F-3894-2CD7AD0EE6D7" name="Debt_payment">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-30 21:34:25 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<engineerTo>
+<item key="0C8EC718-F290-E862-59DB-8A4D39080971" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="debt_payment_id" id="93C817C2-ED84-2A3D-D837-A509E057EA99">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:24:16 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<engineerTo>
+<item key="0C8EC718-F290-E862-59DB-8A4D39080971" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="movement_id" id="0E0A61F5-527A-D7C4-3D1F-072AE6473ED0">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:09:26 UTC</createdTime>
+<generatorID>4C29669C-1968-D7BC-5655-D7D12B910ECF</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<engineerTo>
+<item key="0C8EC718-F290-E862-59DB-8A4D39080971" value="true"/>
+</engineerTo>
+<referedAttribute>C4440E25-5B40-77D6-9F4A-C7D7522BE480</referedAttribute>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="debt_id" id="005633A9-D201-FE70-28FB-51367440B4B8">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:21:35 UTC</createdTime>
+<generatorID>5548BF38-BADE-56E5-6991-254C486B9717</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<engineerTo>
+<item key="0C8EC718-F290-E862-59DB-8A4D39080971" value="true"/>
+</engineerTo>
+<referedAttribute>D127D29E-E1D7-1906-47F8-7B247F6380AE</referedAttribute>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="5166D0C1-635E-5F53-A450-0583F89E835E" name="Debt_payment PK">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:24:23 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<engineerTo>
+<item key="0C8EC718-F290-E862-59DB-8A4D39080971" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>93C817C2-ED84-2A3D-D837-A509E057EA99</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

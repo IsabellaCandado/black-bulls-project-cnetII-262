@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="79A20C2B-78EC-0C81-83C8-F14ED9CA6799" containerWithKeyObject="8C1ACF32-8B3F-B1C3-1A90-3144494870A6" localFKIndex="BF11F325-5EE2-D6F3-5A22-A21F2113A487" name="Role_permission_Permission_FK">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 02:14:26 UTC</createdTime>
+<generatorID>B7F50E50-0253-7C48-3799-7C3E7377B5FD</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<referredTableLongName>Permission</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>AC8922A3-F28C-4F03-D799-0800B6510A6D</referredTableID>
+<keyObject>260921B7-9908-F603-F9BC-3EC944244349</keyObject>
+<referredKeyID>260921B7-9908-F603-F9BC-3EC944244349</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>Permission_ID</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

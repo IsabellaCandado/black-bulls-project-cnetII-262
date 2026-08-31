@@ -1,0 +1,162 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="93136077-31DE-61E4-D700-BF0A944D1376" name="Debt">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 02:14:26 UTC</createdTime>
+<generatorID>A29FACBF-B092-9F4B-69A4-68920A389F63</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Debt_ID" id="1ACD0A2B-77D6-65B7-BE66-865F6386FCA7">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 02:14:26 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<identityColumn>true</identityColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<isSurrogateColumn>true</isSurrogateColumn>
+</Column>
+<Column name="debt_id1" id="C771DEA0-4819-B212-4DB8-89BA68C9F581">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:38:20 UTC</createdTime>
+<generatorID>D127D29E-E1D7-1906-47F8-7B247F6380AE</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="type" id="233D1779-F3F4-A000-D26A-BEBC0196367B">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:38:20 UTC</createdTime>
+<generatorID>38794BE9-71F1-F704-8DC2-AC63A5BCAA94</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="student_id" id="9D812567-B49E-28BE-6221-50277A8293CB">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:38:20 UTC</createdTime>
+<generatorID>E75A2956-75B6-95F5-4D96-0475156CB930</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="30A98F26-F9B7-7A87-256B-1A0FC7C2DC73" referredColumn="AAD6CB42-AC2D-DFFA-0950-2F6296FA3D42"/>
+</associations>
+</Column>
+<Column name="counterparty" id="FF2DC4CE-1CB9-032E-C524-9C30CDA213C0">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:38:20 UTC</createdTime>
+<generatorID>36F2ED3B-7142-751E-F764-58E6F5D8A53F</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="origin_date" id="04EDE4B7-1F23-7381-55F0-725E4F3F01EF">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:38:20 UTC</createdTime>
+<generatorID>BF8FE3C1-18D1-D471-C53B-EBC04425F860</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="limit_date" id="25B8433B-176C-2206-ADBB-2A05681637BC">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:38:20 UTC</createdTime>
+<generatorID>40EF5DEB-A07F-389B-FCFC-E862B4855F7C</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="amount" id="148A5E45-85DF-00E4-754F-21769D2F32D4">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:38:20 UTC</createdTime>
+<generatorID>5A5F08E1-C446-55E0-B6B9-086FF2E2855E</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="outstanding_balance" id="CA496133-6FC5-110E-FA8A-2CB1FA5C9680">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:38:20 UTC</createdTime>
+<generatorID>FD0ECCBD-8117-6CCC-7B5C-D89405C70FF0</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="description" id="60DCDE24-76DB-5521-3CF5-BB00A07D3BE1">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:38:20 UTC</createdTime>
+<generatorID>B2819624-7B48-A9F5-B0C6-1AFBCEF7BD14</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="status" id="BBBA2634-BB6A-1164-EF73-2637F76ACA69">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:38:20 UTC</createdTime>
+<generatorID>E13BB9F3-E125-6C7B-487A-9901998E7A7D</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="F7D804B7-EB44-3D43-12BF-AACBE0F3538C" name="Debt_PK">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 02:14:26 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<indexColumnUsage>
+<colUsage columnID="1ACD0A2B-77D6-65B7-BE66-865F6386FCA7"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="94230357-8D53-92E4-7259-0613F38B5F78" name="Debt_debt_id1_UN">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:38:20 UTC</createdTime>
+<generatorID>DC428FD1-5110-BB63-7DA4-F463E73C4861</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C771DEA0-4819-B212-4DB8-89BA68C9F581"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="7B07D4A1-F1F7-92F2-FEB9-CF5492FFF861" name="Debt_Student_FK">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 02:14:26 UTC</createdTime>
+<generatorID>0C60A60F-AA2D-37CB-D01E-1931EF7FF1D4</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="9D812567-B49E-28BE-6221-50277A8293CB"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="A9C3B1A4-D0DE-8621-17AE-A6C180E984EB" name="Debt_Student_FKv2">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 02:14:26 UTC</createdTime>
+<generatorID>A01BD2A8-8350-006B-20DE-A26ECEA49158</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+</ind_PK_UK>
+</indexes>
+</Table>

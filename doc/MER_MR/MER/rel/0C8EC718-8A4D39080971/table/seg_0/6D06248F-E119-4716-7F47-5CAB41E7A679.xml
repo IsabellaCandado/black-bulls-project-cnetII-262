@@ -1,0 +1,83 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="6D06248F-E119-4716-7F47-5CAB41E7A679" name="User_role">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:38:20 UTC</createdTime>
+<generatorID>48D66828-B106-98ED-2CA1-DAEA1BB09643</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="user_role_id" id="131EF35A-43C4-E1EC-0517-1FBFA2ACF9AC">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:38:20 UTC</createdTime>
+<generatorID>804729C8-30FD-E1CF-8125-32CB43A3A50F</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="User_user_id1" id="750AF3D9-F720-66B8-1304-C1C0E274B037">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:38:20 UTC</createdTime>
+<generatorID>5EB10D86-68E5-0294-2E60-073539CDFEAE</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="FAA5DE8F-05D7-B264-47B7-8DC569063E89" referredColumn="CCACB78D-401B-B10C-3726-92BA78ABBDE0"/>
+</associations>
+</Column>
+<Column name="Role_role_id1" id="B7E2E909-9995-0304-B64F-CC3D6EB8505C">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:38:20 UTC</createdTime>
+<generatorID>40A00501-2201-3A98-6A00-3CC136483894</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="796C2675-89D7-E4A1-9205-15A535B4840C" referredColumn="3E9A3F23-D7C0-DCFB-893B-F941D511A5A6"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="FDC0D489-5868-ACF7-0A30-3E7727D948DE" name="User_role_PK">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:38:20 UTC</createdTime>
+<generatorID>4BA6E0AD-FEF2-3476-1B56-28B4CB30B7E0</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="131EF35A-43C4-E1EC-0517-1FBFA2ACF9AC"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="51C2383F-5D27-A5B8-9EA2-BBA5B8A2111E" name="User_role_Role_FK">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:38:20 UTC</createdTime>
+<generatorID>FAE446F1-4A13-B529-034A-8A5F79A996AF</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="B7E2E909-9995-0304-B64F-CC3D6EB8505C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="D2FDF043-2410-24DD-5E29-F334DF9D43CC" name="User_role_User_FK">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:38:20 UTC</createdTime>
+<generatorID>5AEB0EA7-1E6B-51A9-072B-EDDEA51D058B</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="750AF3D9-F720-66B8-1304-C1C0E274B037"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

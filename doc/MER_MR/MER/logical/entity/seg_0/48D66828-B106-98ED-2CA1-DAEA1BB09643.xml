@@ -1,0 +1,67 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="48D66828-B106-98ED-2CA1-DAEA1BB09643" name="User_role">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 02:35:38 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<engineerTo>
+<item key="0C8EC718-F290-E862-59DB-8A4D39080971" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="user_role_id" id="804729C8-30FD-E1CF-8125-32CB43A3A50F">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:29:55 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<engineerTo>
+<item key="0C8EC718-F290-E862-59DB-8A4D39080971" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="user_id" id="5EB10D86-68E5-0294-2E60-073539CDFEAE">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:00:48 UTC</createdTime>
+<generatorID>5AEB0EA7-1E6B-51A9-072B-EDDEA51D058B</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<engineerTo>
+<item key="0C8EC718-F290-E862-59DB-8A4D39080971" value="true"/>
+</engineerTo>
+<referedAttribute>E0DDCD1F-46BC-D931-5597-7BDB3848F762</referedAttribute>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="role_id" id="40A00501-2201-3A98-6A00-3CC136483894">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:28:26 UTC</createdTime>
+<generatorID>FAE446F1-4A13-B529-034A-8A5F79A996AF</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<engineerTo>
+<item key="0C8EC718-F290-E862-59DB-8A4D39080971" value="true"/>
+</engineerTo>
+<referedAttribute>71EB8B1D-F440-6B26-8BB7-E8AF206FA438</referedAttribute>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="4BA6E0AD-FEF2-3476-1B56-28B4CB30B7E0" name="User_role PK">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:30:00 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<engineerTo>
+<item key="0C8EC718-F290-E862-59DB-8A4D39080971" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>804729C8-30FD-E1CF-8125-32CB43A3A50F</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

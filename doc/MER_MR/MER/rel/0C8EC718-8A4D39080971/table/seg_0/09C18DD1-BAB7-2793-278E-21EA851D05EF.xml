@@ -1,0 +1,119 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="09C18DD1-BAB7-2793-278E-21EA851D05EF" name="Student">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 02:14:26 UTC</createdTime>
+<generatorID>C5068C1E-D7EC-7398-AC62-8169DE8DAF22</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="User_User_ID" id="1977A62B-AB95-07E8-9305-C2E7E8D7B924">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 02:14:26 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="student_id" id="AAD6CB42-AC2D-DFFA-0950-2F6296FA3D42">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:38:20 UTC</createdTime>
+<generatorID>04B52BE7-A85A-532C-1EFE-A926E64EA45D</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="user_id" id="60C4FBE9-011C-FFE8-47BA-860535705F8A">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:38:20 UTC</createdTime>
+<generatorID>707510FE-6C23-8BD0-1474-4A2980457678</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="E60DB63E-9745-1774-199D-0E885CD173FD" referredColumn="CCACB78D-401B-B10C-3726-92BA78ABBDE0"/>
+</associations>
+</Column>
+<Column name="code" id="25E5068D-B199-D280-5B97-E982685188C2">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:38:20 UTC</createdTime>
+<generatorID>F7F6AB3F-A475-DB98-93D2-A763804B3BF9</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="program" id="F59E40C9-761B-CA62-54D4-9F6B968F79AC">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:38:20 UTC</createdTime>
+<generatorID>66F6EAA9-8933-8BED-701A-7E20FF5EB190</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="preferred_currency" id="29D07797-4CB3-AB0D-4154-0F90A6A2A3B0">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:38:20 UTC</createdTime>
+<generatorID>4A90ECC3-07AC-7312-3A3D-70950AD12567</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="DD239C50-5323-122D-A27F-34B6FF88D5D5" name="Student_PK">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 02:14:26 UTC</createdTime>
+<generatorID>E53C2547-FA46-0B8A-BE76-7CECCEB8CA9D</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="AAD6CB42-AC2D-DFFA-0950-2F6296FA3D42"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="ED181060-3CD5-0CA3-D17C-69AFC5182951" name="Student__IDX">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 02:14:26 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>2F7563D9-5181-12FE-078F-9EC3CB164F05</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="1977A62B-AB95-07E8-9305-C2E7E8D7B924"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="E79684C3-5961-1985-A784-C5DF9D84C77C" name="Student__IDX">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:38:20 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>2F7563D9-5181-12FE-078F-9EC3CB164F05</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="60C4FBE9-011C-FFE8-47BA-860535705F8A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="9F10220C-5FBF-DC63-2A55-C9FAC4963DEC" name="Student_User_FK">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 02:14:26 UTC</createdTime>
+<generatorID>2F7563D9-5181-12FE-078F-9EC3CB164F05</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="60C4FBE9-011C-FFE8-47BA-860535705F8A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

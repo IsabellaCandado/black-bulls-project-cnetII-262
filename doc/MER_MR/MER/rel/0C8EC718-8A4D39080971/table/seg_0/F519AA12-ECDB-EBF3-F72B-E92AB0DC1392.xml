@@ -1,0 +1,141 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="F519AA12-ECDB-EBF3-F72B-E92AB0DC1392" name="User">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 02:14:26 UTC</createdTime>
+<generatorID>8A1F17DD-E16B-CCEB-0757-2970311683D8</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="User_ID" id="70F492B5-ACF0-4347-9B80-91BC7A48F923">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 02:14:26 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<identityColumn>true</identityColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<isSurrogateColumn>true</isSurrogateColumn>
+</Column>
+<Column name="Role_Role_ID" id="B6C85495-4D67-D08B-30E7-0D460AF738B2">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 02:14:26 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="user_id1" id="CCACB78D-401B-B10C-3726-92BA78ABBDE0">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:38:20 UTC</createdTime>
+<generatorID>E0DDCD1F-46BC-D931-5597-7BDB3848F762</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="alt_id" id="004B46CB-8A2F-12A3-A2BF-5717A0E0EE47">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:38:20 UTC</createdTime>
+<generatorID>A12ED3EC-2251-6322-0F6E-D7C2FB8AB53F</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="password" id="F03B1E14-C9EB-5C3D-71C8-88A701F9169D">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:38:20 UTC</createdTime>
+<generatorID>5DBE1ADE-94C5-736D-E1A3-AF75286F69DC</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="email" id="85F30387-DA45-133C-D2B0-4D804A265D4D">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:38:20 UTC</createdTime>
+<generatorID>55D443BC-8551-C957-5904-618B486959BA</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="full_name" id="0EA11E07-B077-0CD0-0AFC-08DD6B33732A">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:38:20 UTC</createdTime>
+<generatorID>C2244DF6-7370-9209-002A-62B10E2AAB47</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="photo" id="B1019D94-1E2B-74D6-1D04-3F380303BDE6">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:38:20 UTC</createdTime>
+<generatorID>60008324-AFA4-351E-E814-8852BC3538B9</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="status" id="3CDBD505-5DF2-CF60-5B00-DCBC2496A31D">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:38:20 UTC</createdTime>
+<generatorID>0C54E199-E9C8-F877-9EE8-3D31219F60A0</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="created_at" id="DEE1674F-F7CD-3915-4B48-E5E65D0A2BA5">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:38:20 UTC</createdTime>
+<generatorID>A45B2B28-A10C-4897-B5F6-A78146A33B47</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="updated_at" id="1C20DC3F-9AEF-8F66-EE17-5A8D4A6E59C4">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:38:20 UTC</createdTime>
+<generatorID>D5A10C7F-62FE-4809-267E-A9D7C0199028</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="555D470F-16AE-A7D0-3E8F-4DD74D6864EB" name="User_PK">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 02:14:26 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<indexColumnUsage>
+<colUsage columnID="70F492B5-ACF0-4347-9B80-91BC7A48F923"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="88DDC3B5-2D1D-1536-E322-7E35BB200BBC" name="User_user_id1_UN">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:38:20 UTC</createdTime>
+<generatorID>06FC0738-DD4C-A5CB-FD83-79E1014D8703</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="CCACB78D-401B-B10C-3726-92BA78ABBDE0"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

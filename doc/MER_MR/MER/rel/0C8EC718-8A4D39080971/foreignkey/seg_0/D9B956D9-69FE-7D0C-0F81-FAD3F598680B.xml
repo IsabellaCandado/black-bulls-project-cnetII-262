@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="D9B956D9-69FE-7D0C-0F81-FAD3F598680B" containerWithKeyObject="07B88542-4996-D9C0-E290-A85209489970" localFKIndex="C1C4FFD9-BE80-BF7A-AEBA-B7BCBD192226" name="Movement_Account_FK">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 02:14:26 UTC</createdTime>
+<generatorID>964B1C5E-2A70-8070-6672-04FEF17F2026</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<referredTableLongName>Account</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>124B1687-0191-9B57-413F-571B83136D9F</referredTableID>
+<keyObject>9ACB9CB3-26E1-7B4C-C97B-4DFB07268929</keyObject>
+<referredKeyID>9ACB9CB3-26E1-7B4C-C97B-4DFB07268929</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>Account_ID</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

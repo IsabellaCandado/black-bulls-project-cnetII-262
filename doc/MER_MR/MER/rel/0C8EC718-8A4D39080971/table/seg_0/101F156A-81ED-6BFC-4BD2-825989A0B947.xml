@@ -1,0 +1,141 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="101F156A-81ED-6BFC-4BD2-825989A0B947" name="Programmed_movement">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 02:14:26 UTC</createdTime>
+<generatorID>28E06341-0940-97B7-57AB-85BAFA203EEE</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Programmed_movement_ID" id="0783C357-6FC0-D94A-673D-EBFF31AB91D9">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 02:14:26 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<identityColumn>true</identityColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<isSurrogateColumn>true</isSurrogateColumn>
+</Column>
+<Column name="programed_movement_id" id="18E83FB9-1046-4968-D0CC-A51D9535ED0F">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:38:20 UTC</createdTime>
+<generatorID>81929B94-B976-3DB3-7E48-24FF65434BEB</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="amount" id="3F5F6BE2-3607-B6AF-DC3D-008D87E0AD22">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:38:20 UTC</createdTime>
+<generatorID>ED30CABB-4E2F-528A-B09A-B2E8685AC8B5</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="student_id" id="46AA211A-BD71-C726-505F-837AA24BA28F">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:38:20 UTC</createdTime>
+<generatorID>52F6E5E6-103A-EBC6-45AD-D7274FFDD422</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="1AA7CE4F-3720-A598-AAB6-CC8D443E0955" referredColumn="AAD6CB42-AC2D-DFFA-0950-2F6296FA3D42"/>
+</associations>
+</Column>
+<Column name="Category_category_id1" id="9C9031DA-8F55-C218-B767-036F1229CDB2">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:38:20 UTC</createdTime>
+<generatorID>F6F8F49F-A322-4AE7-8524-889C6BA4EFAA</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="38B25931-9B0F-2788-D15B-C6CA0E2DDB31" referredColumn="AE0CB7E0-727A-492B-3AE3-CF9CCDF80F69"/>
+</associations>
+</Column>
+<Column name="periodicity" id="4EC153DE-C332-3E72-41CC-94CC33993C1D">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:38:20 UTC</createdTime>
+<generatorID>D2D86B91-45AE-99E3-0823-5330BD1F617D</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="court_date" id="46C66201-1156-1253-5099-E9EEFCAC7F1A">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:38:20 UTC</createdTime>
+<generatorID>1205FB55-6B30-3AE6-77D8-F2266C1078DE</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="status" id="C89ABF1A-0F76-1E9E-12EB-43D1F798D9BB">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:38:20 UTC</createdTime>
+<generatorID>04987B24-8791-3167-4E98-B92AAFA4BED5</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="EF86290F-85A1-94D3-1923-2B8AD356B206" name="Programmed_movement_PK">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 02:14:26 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<indexColumnUsage>
+<colUsage columnID="0783C357-6FC0-D94A-673D-EBFF31AB91D9"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="3CD081A4-7CFE-3FDC-E6B9-E72CC7AD13D5" name="Programmed_movement_programed_movement_id_UN">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:38:20 UTC</createdTime>
+<generatorID>6C7182D8-0D9B-7102-8C3C-419741CAA5EF</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="18E83FB9-1046-4968-D0CC-A51D9535ED0F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="9EA183F3-AE33-857F-E990-FBB3F7A6D468" name="Programmed_movement_Student_FK">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 02:14:26 UTC</createdTime>
+<generatorID>DA133E64-0D97-E3D8-6B76-C684EBABD6E9</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="46AA211A-BD71-C726-505F-837AA24BA28F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="2F14EDC9-70A2-DB7D-6EC2-F14239B329A8" name="Programmed_movement_Category_FK">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:38:20 UTC</createdTime>
+<generatorID>B4C5BF8A-6E36-F690-BAD6-99855DB95410</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="9C9031DA-8F55-C218-B767-036F1229CDB2"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="E2C971FF-F12B-28B6-4B64-B7FE2C1B80FB" containerWithKeyObject="CB4FD6E3-4238-92D5-DD88-E3D077D80DB5" localFKIndex="C9359298-1AA8-8104-E68D-A0638EB8C5C1" name="Budget_Category_FK">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 02:14:26 UTC</createdTime>
+<generatorID>C623EF7B-63A4-83F7-0467-46FE414B5E21</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<referredTableLongName>Category</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>47C33082-E3DC-E253-D3A3-A922E47B40EE</referredTableID>
+<keyObject>C94ADD47-D389-2EDC-F3FA-0FFA82947A90</keyObject>
+<referredKeyID>C94ADD47-D389-2EDC-F3FA-0FFA82947A90</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>Category_ID</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

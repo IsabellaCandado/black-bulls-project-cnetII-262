@@ -1,0 +1,55 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="BD20EAF4-BCC9-C542-F8A1-EF35615A9B70" name="Savings_contribution">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-30 21:34:57 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<engineerTo>
+<item key="0C8EC718-F290-E862-59DB-8A4D39080971" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="saving_contribution_id" id="A0A658AD-2FD3-31C0-FBC4-58EDE6DAB805">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:31:01 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<engineerTo>
+<item key="0C8EC718-F290-E862-59DB-8A4D39080971" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="movement_id" id="6D7D0579-2F6D-DE4C-5AA8-840CA2E87375">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:09:26 UTC</createdTime>
+<generatorID>DF2D048F-CCD5-65D7-4701-5BFE80D5C68E</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<engineerTo>
+<item key="0C8EC718-F290-E862-59DB-8A4D39080971" value="true"/>
+</engineerTo>
+<referedAttribute>C4440E25-5B40-77D6-9F4A-C7D7522BE480</referedAttribute>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="4EDD30DE-87D2-D2AC-179B-86AC9F28CA23" name="Savings_contribution PK">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:31:09 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<engineerTo>
+<item key="0C8EC718-F290-E862-59DB-8A4D39080971" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>A0A658AD-2FD3-31C0-FBC4-58EDE6DAB805</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="59B5D015-41CB-7F9D-A79F-40A2AFE96F80" containerWithKeyObject="8D8D98AC-1C7B-C938-FFC9-40E8656D4929" localFKIndex="2B53DECD-9AA7-8B2F-0404-C205C208FEDE" name="Debt_payment_Debt_FK">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 02:14:26 UTC</createdTime>
+<generatorID>5548BF38-BADE-56E5-6991-254C486B9717</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<referredTableLongName>Debt</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>93136077-31DE-61E4-D700-BF0A944D1376</referredTableID>
+<keyObject>F7D804B7-EB44-3D43-12BF-AACBE0F3538C</keyObject>
+<referredKeyID>F7D804B7-EB44-3D43-12BF-AACBE0F3538C</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>Debt_ID</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

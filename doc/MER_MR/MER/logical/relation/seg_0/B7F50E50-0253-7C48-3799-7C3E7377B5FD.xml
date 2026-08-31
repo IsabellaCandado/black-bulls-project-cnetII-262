@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Relation_12" directorySegmentName="seg_0" id="B7F50E50-0253-7C48-3799-7C3E7377B5FD">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-30 21:42:26 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<engineerTo>
+<item key="0C8EC718-F290-E862-59DB-8A4D39080971" value="true"/>
+</engineerTo>
+<sourcePk>236664BD-8926-CBDC-FD8C-7853EC680B5C</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>79D0C027-F8B5-C64D-30EF-8A7B364BF824</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>002BAA90-5E80-F079-8F0E-CF0F773ACC60</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

@@ -1,0 +1,144 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="809BD847-D3F9-F0E4-EA77-55B8B9AB66C0" name="Movement">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-30 21:32:56 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<engineerTo>
+<item key="0C8EC718-F290-E862-59DB-8A4D39080971" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="movement_id" id="C4440E25-5B40-77D6-9F4A-C7D7522BE480">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:08:05 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<engineerTo>
+<item key="0C8EC718-F290-E862-59DB-8A4D39080971" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="type" id="B28CDE94-E9C8-D594-A6C5-AC77D539AA6A">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:23:20 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<engineerTo>
+<item key="0C8EC718-F290-E862-59DB-8A4D39080971" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="amount" id="F8FBFEC9-F4D6-712C-38AF-963F30A4A292">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:07:54 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<engineerTo>
+<item key="0C8EC718-F290-E862-59DB-8A4D39080971" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="student_id" id="178EF507-C875-618B-9EE8-28C38D68A1D8">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:02:51 UTC</createdTime>
+<generatorID>69761DDA-28BA-2FD9-4B20-51DE0D474BCF</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<engineerTo>
+<item key="0C8EC718-F290-E862-59DB-8A4D39080971" value="true"/>
+</engineerTo>
+<referedAttribute>04B52BE7-A85A-532C-1EFE-A926E64EA45D</referedAttribute>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="account_id" id="57DFF323-56CE-5B27-F5FB-3F0B5B10AFBE">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:06:09 UTC</createdTime>
+<generatorID>964B1C5E-2A70-8070-6672-04FEF17F2026</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<engineerTo>
+<item key="0C8EC718-F290-E862-59DB-8A4D39080971" value="true"/>
+</engineerTo>
+<referedAttribute>0EBA0D70-1893-C613-FB73-64B5F0EA5338</referedAttribute>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="category_id" id="24726387-939C-84EE-D777-379CA04C6943">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:07:35 UTC</createdTime>
+<generatorID>6AF2ED55-55C7-2E14-A6B7-EC7B77100D98</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<engineerTo>
+<item key="0C8EC718-F290-E862-59DB-8A4D39080971" value="true"/>
+</engineerTo>
+<referedAttribute>A19078CA-3824-1F12-DD52-968BB004C576</referedAttribute>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="date" id="68AEECFD-9BAD-E70A-979F-F351A31045B5">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:08:43 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<engineerTo>
+<item key="0C8EC718-F290-E862-59DB-8A4D39080971" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="description" id="C138AC2E-C9A3-E98A-4FFD-A1926C0714B9">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:08:47 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<engineerTo>
+<item key="0C8EC718-F290-E862-59DB-8A4D39080971" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="photo" id="F160133E-AF27-DFD7-09DD-6B8ED0CF3998">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:09:05 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<engineerTo>
+<item key="0C8EC718-F290-E862-59DB-8A4D39080971" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="programed_movement_id" id="A7737475-AA36-867A-6888-5F22B2C06A75">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:14:09 UTC</createdTime>
+<generatorID>BC98B2EC-155B-C292-219A-6CCFE0EB33BA</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<engineerTo>
+<item key="0C8EC718-F290-E862-59DB-8A4D39080971" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<referedAttribute>81929B94-B976-3DB3-7E48-24FF65434BEB</referedAttribute>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="B89D874B-78D4-BE9F-7E53-387E1F68FFCB" name="Movement PK">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:08:20 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<engineerTo>
+<item key="0C8EC718-F290-E862-59DB-8A4D39080971" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>C4440E25-5B40-77D6-9F4A-C7D7522BE480</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

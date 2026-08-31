@@ -1,0 +1,127 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="7A39A418-BF4A-74DA-8D65-6E2E45F4E456" name="Savings_contribution">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 02:14:26 UTC</createdTime>
+<generatorID>BD20EAF4-BCC9-C542-F8A1-EF35615A9B70</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Savings_plan_contributor_Savings_plan_contributor_ID" id="56E9777D-0A3F-984A-A45E-D9BE071B67A2">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 02:14:26 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Movement_Movement_ID" id="365C6F1E-8A4F-096F-C758-BD2C2C988FFA">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 02:14:26 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="saving_contribution_id" id="C5FAFC3F-B258-132B-0318-D436B8C91D7C">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:38:20 UTC</createdTime>
+<generatorID>A0A658AD-2FD3-31C0-FBC4-58EDE6DAB805</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="movement_id" id="D79CEC8A-95A5-68E8-C001-5B1BFB8A1658">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:38:20 UTC</createdTime>
+<generatorID>6D7D0579-2F6D-DE4C-5AA8-840CA2E87375</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="D9F2E266-0C99-A2AC-BA9F-234929E5E903" referredColumn="CC9AE255-DDC1-279E-ED6B-8EBA31972388"/>
+</associations>
+</Column>
+<Column name="savings_plan_contributor_id" id="531F9D28-049D-CF65-0C4D-F338445E9F63">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:38:20 UTC</createdTime>
+<generatorID>53D9A0A3-33AE-5C36-5B54-3A5620DE0DEC</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="1E5DF19B-1792-2463-7220-A03822A1FF58" referredColumn="A93EBEEA-5F9D-7E4A-5EDC-628D43762D1A"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="505D2E5F-8111-C00B-7F66-5520C99F275B" name="Savings_contribution_PK">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:38:20 UTC</createdTime>
+<generatorID>4EDD30DE-87D2-D2AC-179B-86AC9F28CA23</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C5FAFC3F-B258-132B-0318-D436B8C91D7C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="91B993B1-FF34-FAD0-4E15-AF5AB09782EA" name="Savings_contribution__IDX">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 02:14:26 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>DF2D048F-CCD5-65D7-4701-5BFE80D5C68E</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="365C6F1E-8A4F-096F-C758-BD2C2C988FFA"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="B978B5E3-9E29-4082-0051-399F8A1E2DA8" name="Savings_contribution__IDX">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:38:20 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>DF2D048F-CCD5-65D7-4701-5BFE80D5C68E</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="D79CEC8A-95A5-68E8-C001-5B1BFB8A1658"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="D21F0236-A3FB-2D94-0320-AEFC398705AF" name="Savings_contribution_Savings_plan_contributor_FK">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 02:14:26 UTC</createdTime>
+<generatorID>1EACE567-E332-B8A3-F86C-9295976D6C93</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="531F9D28-049D-CF65-0C4D-F338445E9F63"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="2FEBC3B6-4722-D774-712A-45DB2ABBF034" name="Savings_contribution_Movement_FK">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 02:14:26 UTC</createdTime>
+<generatorID>DF2D048F-CCD5-65D7-4701-5BFE80D5C68E</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D79CEC8A-95A5-68E8-C001-5B1BFB8A1658"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

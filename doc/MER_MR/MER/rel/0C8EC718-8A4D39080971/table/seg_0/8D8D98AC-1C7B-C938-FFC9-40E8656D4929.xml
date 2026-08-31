@@ -1,0 +1,127 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="8D8D98AC-1C7B-C938-FFC9-40E8656D4929" name="Debt_payment">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 02:14:26 UTC</createdTime>
+<generatorID>C909AF1C-51F0-114F-3894-2CD7AD0EE6D7</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Debt_Debt_ID" id="A4FFD119-5B0D-9BDB-BA54-3C4522B8612B">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 02:14:26 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Movement_Movement_ID" id="1C146C7B-990D-7CA9-B459-E1639F41F1AA">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 02:14:26 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="debt_payment_id" id="E8F782DF-039F-7187-9422-30693466202E">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:38:20 UTC</createdTime>
+<generatorID>93C817C2-ED84-2A3D-D837-A509E057EA99</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="movement_id" id="4929FF1B-9AD2-6893-9D56-BFDA27E3A568">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:38:20 UTC</createdTime>
+<generatorID>0E0A61F5-527A-D7C4-3D1F-072AE6473ED0</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="666A27C7-D355-6174-F068-B680F2E16929" referredColumn="CC9AE255-DDC1-279E-ED6B-8EBA31972388"/>
+</associations>
+</Column>
+<Column name="debt_id" id="6A449A26-3054-908E-9837-55E08D8665BA">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:38:20 UTC</createdTime>
+<generatorID>005633A9-D201-FE70-28FB-51367440B4B8</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="59B5D015-41CB-7F9D-A79F-40A2AFE96F80" referredColumn="C771DEA0-4819-B212-4DB8-89BA68C9F581"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="FBDD610C-4858-0975-5A73-0533A01DBA65" name="Debt_payment_PK">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:38:20 UTC</createdTime>
+<generatorID>5166D0C1-635E-5F53-A450-0583F89E835E</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E8F782DF-039F-7187-9422-30693466202E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="97B70A3E-EA81-D950-E39A-78DD5C5BEA5E" name="Debt_payment__IDX">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 02:14:26 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>4C29669C-1968-D7BC-5655-D7D12B910ECF</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="1C146C7B-990D-7CA9-B459-E1639F41F1AA"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="02D80F8A-D245-EA15-9978-5276C3A131DF" name="Debt_payment__IDX">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:38:20 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>4C29669C-1968-D7BC-5655-D7D12B910ECF</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="4929FF1B-9AD2-6893-9D56-BFDA27E3A568"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="2B53DECD-9AA7-8B2F-0404-C205C208FEDE" name="Debt_payment_Debt_FK">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 02:14:26 UTC</createdTime>
+<generatorID>5548BF38-BADE-56E5-6991-254C486B9717</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="6A449A26-3054-908E-9837-55E08D8665BA"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="F1CF69DF-6F25-12BB-F561-55FA294BEE00" name="Debt_payment_Movement_FK">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 02:14:26 UTC</createdTime>
+<generatorID>4C29669C-1968-D7BC-5655-D7D12B910ECF</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4929FF1B-9AD2-6893-9D56-BFDA27E3A568"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

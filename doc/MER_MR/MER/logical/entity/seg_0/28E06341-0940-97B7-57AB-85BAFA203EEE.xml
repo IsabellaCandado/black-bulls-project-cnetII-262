@@ -1,0 +1,107 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="28E06341-0940-97B7-57AB-85BAFA203EEE" name="Programmed_movement">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-30 21:33:07 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<engineerTo>
+<item key="0C8EC718-F290-E862-59DB-8A4D39080971" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="programed_movement_id" id="81929B94-B976-3DB3-7E48-24FF65434BEB">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:09:58 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<engineerTo>
+<item key="0C8EC718-F290-E862-59DB-8A4D39080971" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="amount" id="ED30CABB-4E2F-528A-B09A-B2E8685AC8B5">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:09:52 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<engineerTo>
+<item key="0C8EC718-F290-E862-59DB-8A4D39080971" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="student_id" id="52F6E5E6-103A-EBC6-45AD-D7274FFDD422">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:02:51 UTC</createdTime>
+<generatorID>DA133E64-0D97-E3D8-6B76-C684EBABD6E9</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<engineerTo>
+<item key="0C8EC718-F290-E862-59DB-8A4D39080971" value="true"/>
+</engineerTo>
+<referedAttribute>04B52BE7-A85A-532C-1EFE-A926E64EA45D</referedAttribute>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="category_id" id="F6F8F49F-A322-4AE7-8524-889C6BA4EFAA">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:07:35 UTC</createdTime>
+<generatorID>B4C5BF8A-6E36-F690-BAD6-99855DB95410</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<engineerTo>
+<item key="0C8EC718-F290-E862-59DB-8A4D39080971" value="true"/>
+</engineerTo>
+<referedAttribute>A19078CA-3824-1F12-DD52-968BB004C576</referedAttribute>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="periodicity" id="D2D86B91-45AE-99E3-0823-5330BD1F617D">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:10:27 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<engineerTo>
+<item key="0C8EC718-F290-E862-59DB-8A4D39080971" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="court_date" id="1205FB55-6B30-3AE6-77D8-F2266C1078DE">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:12:27 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<engineerTo>
+<item key="0C8EC718-F290-E862-59DB-8A4D39080971" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="status" id="04987B24-8791-3167-4E98-B92AAFA4BED5">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:12:53 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<engineerTo>
+<item key="0C8EC718-F290-E862-59DB-8A4D39080971" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="6C7182D8-0D9B-7102-8C3C-419741CAA5EF" name="Programmed_movement PK">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:10:25 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<engineerTo>
+<item key="0C8EC718-F290-E862-59DB-8A4D39080971" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>81929B94-B976-3DB3-7E48-24FF65434BEB</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

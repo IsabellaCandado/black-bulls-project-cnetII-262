@@ -1,0 +1,85 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="C5068C1E-D7EC-7398-AC62-8169DE8DAF22" name="Student">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-30 21:31:43 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<engineerTo>
+<item key="0C8EC718-F290-E862-59DB-8A4D39080971" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="student_id" id="04B52BE7-A85A-532C-1EFE-A926E64EA45D">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:02:41 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<engineerTo>
+<item key="0C8EC718-F290-E862-59DB-8A4D39080971" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="user_id" id="707510FE-6C23-8BD0-1474-4A2980457678">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:00:48 UTC</createdTime>
+<generatorID>2F7563D9-5181-12FE-078F-9EC3CB164F05</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<engineerTo>
+<item key="0C8EC718-F290-E862-59DB-8A4D39080971" value="true"/>
+</engineerTo>
+<referedAttribute>E0DDCD1F-46BC-D931-5597-7BDB3848F762</referedAttribute>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="code" id="F7F6AB3F-A475-DB98-93D2-A763804B3BF9">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:01:01 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<engineerTo>
+<item key="0C8EC718-F290-E862-59DB-8A4D39080971" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="program" id="66F6EAA9-8933-8BED-701A-7E20FF5EB190">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:01:10 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<engineerTo>
+<item key="0C8EC718-F290-E862-59DB-8A4D39080971" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="preferred_currency" id="4A90ECC3-07AC-7312-3A3D-70950AD12567">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:03:34 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<engineerTo>
+<item key="0C8EC718-F290-E862-59DB-8A4D39080971" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="E53C2547-FA46-0B8A-BE76-7CECCEB8CA9D" name="Student PK">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 02:12:24 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<engineerTo>
+<item key="0C8EC718-F290-E862-59DB-8A4D39080971" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>04B52BE7-A85A-532C-1EFE-A926E64EA45D</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

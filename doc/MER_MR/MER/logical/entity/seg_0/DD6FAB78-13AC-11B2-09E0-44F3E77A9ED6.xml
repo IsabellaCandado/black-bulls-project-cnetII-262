@@ -1,0 +1,67 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="DD6FAB78-13AC-11B2-09E0-44F3E77A9ED6" name="Savings_plan_contributor">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-30 21:35:25 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<engineerTo>
+<item key="0C8EC718-F290-E862-59DB-8A4D39080971" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="savings_plan_contributor_id" id="6571329D-FD5C-36D2-1434-3837725CE6B5">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:29:38 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<engineerTo>
+<item key="0C8EC718-F290-E862-59DB-8A4D39080971" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="student_id" id="21A44B0D-CC01-B53C-F2C3-1C7A4EDC27DA">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:02:51 UTC</createdTime>
+<generatorID>3303D9C9-5639-18D4-D2C3-2164635CC772</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<engineerTo>
+<item key="0C8EC718-F290-E862-59DB-8A4D39080971" value="true"/>
+</engineerTo>
+<referedAttribute>04B52BE7-A85A-532C-1EFE-A926E64EA45D</referedAttribute>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="saving_plan_id" id="12B0B6AB-1B4A-D491-D9CA-2D7353F52E17">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:26:14 UTC</createdTime>
+<generatorID>5B68AFA1-4F31-5304-2982-78A2A2920D97</generatorID>
+<ownerDesignName>MER</ownerDesignName>
+<engineerTo>
+<item key="0C8EC718-F290-E862-59DB-8A4D39080971" value="true"/>
+</engineerTo>
+<referedAttribute>514311CE-018B-67DC-9936-EE6D58954051</referedAttribute>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="3E0F4958-1C4C-6B78-EA8F-B5460EB5F337" name="Savings_plan_contributor PK">
+<createdBy>belit</createdBy>
+<createdTime>2026-08-31 03:26:40 UTC</createdTime>
+<ownerDesignName>MER</ownerDesignName>
+<engineerTo>
+<item key="0C8EC718-F290-E862-59DB-8A4D39080971" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>6571329D-FD5C-36D2-1434-3837725CE6B5</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
